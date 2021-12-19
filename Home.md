@@ -1,1 +1,1 @@
-Welcome to the random wiki!
+lorem ipsum
